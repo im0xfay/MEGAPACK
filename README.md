@@ -7,7 +7,7 @@
 
 [![type](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2400&pause=1200&color=B48EAD&center=true&vCenter=true&width=920&height=38&lines=root%20cause%20first%20%C2%B7%20prove%20it%20in%20the%20lab%20%C2%B7%20report%20the%20negative%20honestly)](#)
 
-[![status](https://img.shields.io/badge/status-lab-verified-A855F7?style=flat-square&labelColor=0a0007)](#) [![author](https://img.shields.io/badge/author-im0xfay-0a0007?style=flat-square&labelColor=6A0572)](https://github.com/im0xfay)
+[![status](https://img.shields.io/badge/status-lab--verified-A855F7?style=flat-square&labelColor=0a0007)](#) [![author](https://img.shields.io/badge/author-im0xfay-0a0007?style=flat-square&labelColor=6A0572)](https://github.com/im0xfay)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0007,50:6A0572,100:0a0007&height=3&width=1000"/>
 
@@ -193,6 +193,8 @@ MEGAPACK-report.md     report agregat (generate: mp.py --report)
 
 Detect-only secara default. Mode destruktif terpisah di balik dua flag eksplisit.
 Gunakan hanya pada sistem yang Anda berwenang uji.
+
+---
 
 ---
 
